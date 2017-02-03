@@ -1,13 +1,15 @@
 Bienvenido a la wiki de la bolsa de trabajo de BilboTec!
 En esta página vamos a explicar como está estructurada la aplicación y sus funciones.
 
-Tiene tres partes importantes, que corresponden a los tres tipos de usuario que hay:
+### Tiene tres partes importantes, que corresponden a los tres tipos de usuario que hay:
+
 1. Alumno/ExAlumno
 2. Empresa
 3. Profesor
 
-****ALUMNO****
+# ALUMNO
 El menu del alumno tiene tres pestañas:
+
 1. Ofertas
 2. Candidaturas
 3. Perfil
