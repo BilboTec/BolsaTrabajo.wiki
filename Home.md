@@ -20,3 +20,16 @@ En esta pestaña los alumnos pueden ver una pequeña descripción de las ofertas
 Pinchando en cada una de las ofertas se ve la información completa y hay un botón para que se inscriban a ella. 
 
 ## Candidaturas
+En esta pestaña se muestran todas las ofertas a las que se haya apuntado el alumno, si pincha encima de alguna de ellas se muestra la descripción completa de la oferta.
+
+## Perfil
+En el perfil de alumno se muestran todos los datos, dividiendo cada apartado de la siguiente manera:
+
+1. Datos Personales
+2. Experiencia Laboral
+3. Formación Académica
+4. Formación Complementaria
+5. Idiomas
+6. Otros Datos
+
+Cada apartado se puede editar por separado
