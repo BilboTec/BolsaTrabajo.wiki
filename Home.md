@@ -1,6 +1,9 @@
 Bienvenido a la wiki de la bolsa de trabajo de BilboTec!
 En esta página vamos a explicar como está estructurada la aplicación y sus funciones.
 
+###En el menú principal esta la parte del usuario y del idioma.
+En usuario el botón de cerrar sesión.
+En idioma se puede elegir entre euskera y castellano. 
 ### Tiene tres partes importantes, que corresponden a los tres tipos de usuario que hay:
 
 1. Alumno/ExAlumno
@@ -90,6 +93,3 @@ En la parte de administrador se pueden modificar, añadir y eliminar:
 8. Profesores (Cuando se añade un profesor, su contraseña es su nombre)
 9. Copias de seguridad (Cambiar configuración y realizar copias)
 
-###En el menú principal esta la parte del usuario y del idioma.
-En usuario el botón de cerrar sesión.
-En idioma se puede elegir entre euskera y castellano. 
