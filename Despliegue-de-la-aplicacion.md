@@ -15,7 +15,7 @@
 
     $db['default'] = array(
 
-	'dsn'	=> '',
+	&emsp;'dsn'	=> '',
 
 	'hostname' => '&lt;host&gt;',
 
