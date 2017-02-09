@@ -10,8 +10,11 @@
 * Editar /application/config/database.php y sustituir su contenido por el siguiente con la configuracion de la base de datos:
 
 $active_group = 'default';
+
 $query_builder = TRUE;
+
 $db['default'] = array(
+
 	'dsn'	=> '',
 	'hostname' => '<host>',
 	'username' => '<nombre usuario>',
