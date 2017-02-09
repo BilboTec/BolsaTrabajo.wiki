@@ -17,7 +17,7 @@
 
 	'dsn'	=> '',
 
-	'hostname' => '<host>',
+	'hostname' => '&lt;host&gt;',
 
 	'username' => '<nombre usuario>',
 
