@@ -11,8 +11,7 @@
 
 $active_group = 'default';
 $query_builder = TRUE;
-$db['default'] = array(
-
+$db['default'] = array(<br>
 	'dsn'	=> '',
 	'hostname' => '<host>',
 	'username' => '<nombre usuario>',
