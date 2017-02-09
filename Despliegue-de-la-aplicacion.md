@@ -19,11 +19,11 @@
 
 	'hostname' => '&lt;host&gt;',
 
-	'username' => '<nombre usuario>',
+	'username' => '&lt;nombre usuario&gt;',
 
-	'password' => '<contraseña de la bd>',
+	'password' => '&lt;contraseña de la bd&gt;',
 
-	'database' => '<nombre de la bd>',
+	'database' => '&lt;nombre de la bd&gt;',
 
 	'dbdriver' => 'mysqli',
 
