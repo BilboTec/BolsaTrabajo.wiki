@@ -15,43 +15,43 @@
 
     $db['default'] = array(
 
-	    'dsn'	=> '',
+	'dsn'	=> '',
 
-	    'hostname' => '<host>',
+	'hostname' => '<host>',
 
-	    'username' => '<nombre usuario>',
+	'username' => '<nombre usuario>',
 
-	    'password' => '<contraseña de la bd>',
+	'password' => '<contraseña de la bd>',
 
-	    'database' => '<nombre de la bd>',
+	'database' => '<nombre de la bd>',
 
-	    'dbdriver' => 'mysqli',
+	'dbdriver' => 'mysqli',
 
-	    'dbprefix' => '',
+	'dbprefix' => '',
 
-	    'pconnect' => FALSE,
+	'pconnect' => FALSE,
 
-	    'db_debug' => (ENVIRONMENT !== 'production'),
+	'db_debug' => (ENVIRONMENT !== 'production'),
 
-	    'cache_on' => FALSE,
+	'cache_on' => FALSE,
 
-	    'cachedir' => '',
+	'cachedir' => '',
 
-	    'char_set' => 'utf8',
+	'char_set' => 'utf8',
 
-	    'dbcollat' => 'utf8_general_ci',
+	'dbcollat' => 'utf8_general_ci',
 
-	    'swap_pre' => '',
+	'swap_pre' => '',
 
-	    'encrypt' => FALSE,
+	'encrypt' => FALSE,
 
-	    'compress' => FALSE,
+	'compress' => FALSE,
 
-	    'stricton' => FALSE,
+	'stricton' => FALSE,
 
-	    'failover' => array(),
+	'failover' => array(),
 
-	    'save_queries' => TRUE
+	'save_queries' => TRUE
     );
 
 
