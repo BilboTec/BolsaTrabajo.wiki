@@ -55,5 +55,6 @@
     );
 
 
+
 * Ejecutar la url **<direccion>/Migraciones** 
 * Para empezar a utilizar la aplicacion loguearse como admin@bolsatrabajo.es con contraseña admin.
