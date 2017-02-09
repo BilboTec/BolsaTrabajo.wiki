@@ -17,41 +17,41 @@
 
 	&emsp;'dsn'	=> '',
 
-	'hostname' => '&lt;host&gt;',
+	&emsp;'hostname' => '&lt;host&gt;',
 
-	'username' => '&lt;nombre usuario&gt;',
+	&emsp;'username' => '&lt;nombre usuario&gt;',
 
-	'password' => '&lt;contraseña de la bd&gt;',
+	&emsp;'password' => '&lt;contraseña de la bd&gt;',
 
-	'database' => '&lt;nombre de la bd&gt;',
+	&emsp;'database' => '&lt;nombre de la bd&gt;',
 
-	'dbdriver' => 'mysqli',
+	&emsp;'dbdriver' => 'mysqli',
 
-	'dbprefix' => '',
+	&emsp;'dbprefix' => '',
 
-	'pconnect' => FALSE,
+	&emsp;'pconnect' => FALSE,
 
-	'db_debug' => (ENVIRONMENT !== 'production'),
+	&emsp;'db_debug' => (ENVIRONMENT !== 'production'),
 
-	'cache_on' => FALSE,
+	&emsp;'cache_on' => FALSE,
 
-	'cachedir' => '',
+	&emsp;'cachedir' => '',
 
-	'char_set' => 'utf8',
+	&emsp;'char_set' => 'utf8',
 
-	'dbcollat' => 'utf8_general_ci',
+	&emsp;'dbcollat' => 'utf8_general_ci',
 
-	'swap_pre' => '',
+	&emsp;'swap_pre' => '',
 
-	'encrypt' => FALSE,
+	&emsp;'encrypt' => FALSE,
 
-	'compress' => FALSE,
+	&emsp;'compress' => FALSE,
 
-	'stricton' => FALSE,
+	&emsp;'stricton' => FALSE,
 
-	'failover' => array(),
+	&emsp;'failover' => array(),
 
-	'save_queries' => TRUE
+	&emsp;'save_queries' => TRUE
     );
 
 
