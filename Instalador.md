@@ -5,7 +5,7 @@ Para iniciar el instalador escriba en el navegador la siguiente dirección [bols
 Siga las instrucciones para que se complete la instalación correctamente.
 
 Paso 1:
-![](http://farm3.staticflickr.com/2776/33009675695_8472f72687_b.jpg)
+![](http://farm3.staticflickr.com/2665/33009676225_7e2d42a884_b.jpg)
 
 Paso 2:
 ![](http://farm3.staticflickr.com/2863/33009676035_18e7345c82_b.jpg)
