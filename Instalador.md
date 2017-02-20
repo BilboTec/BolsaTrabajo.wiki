@@ -1,6 +1,6 @@
 Una vez hecho el despliegue de la aplicación
 
-Para iniciar el instalador escriba en el navegador la siguiente dirección [bolsatrabajo.local/Instalador](http://bolsatrabajo.local/Instalador).
+Para iniciar el instalador acceda a la dirección http://<su_dominio>/Instalador.
 
 Siga las instrucciones para que se complete la instalación correctamente.
 
