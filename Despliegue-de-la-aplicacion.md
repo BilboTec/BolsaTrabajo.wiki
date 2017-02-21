@@ -1,3 +1,4 @@
+
 # Requisitos 
 
 * PHP (Minimo 5)
@@ -6,6 +7,7 @@
 
 # Instalación
 
+* Hay dos maneras de instalar la aplicación: manualmente o mediante el instalador(3er punto de la Wiki) .
 * Extraer el zip descargado del github o clonar el repositorio en la raiz del servidor.
 * Editar /application/config/database.php y sustituir su contenido por el siguiente con la configuracion de la base de datos:
 
